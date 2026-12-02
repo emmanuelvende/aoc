@@ -3,10 +3,7 @@ W = "roygbv"
 
 def dist_to_next_wp(fromwp, nextwp):
     i = W.index(fromwp) + 1
-    if nextwp in W[i:]:
-        return W[i:].index(nextwp) + 1
-    else:
-        return (W[i:] + W).index(nextwp) + 1
+    return (W[i:] + W).index(nextwp) + 1
 
 
 route = open("in.txt", "r").read()
